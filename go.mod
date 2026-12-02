@@ -109,6 +109,8 @@ require (
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.1-0.20261117190556-9e7a977af666 // indirect
 	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
+	google.golang.org/api v0.317.0 // indirect
+	google.golang.org/genproto v0.0.0-20261201194521-28d205f37f71 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261201194521-28d205f37f71 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261201194521-28d205f37f71 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
