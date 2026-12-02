@@ -28,7 +28,7 @@ require (
 	github.com/x-cray/logrus-prefixed-formatter v0.5.2
 	go.uber.org/goleak v1.3.0
 	golang.org/x/crypto v0.59.1-0.20261123192653-4dc4fb521066
-	golang.org/x/exp v0.0.0-20261124000051-d6646c509b6d
+	golang.org/x/exp v0.0.0-20261201173642-769317750722
 	golang.org/x/net v0.63.1-0.20261119175338-fd4c9ad54137
 	golang.org/x/sync v0.25.0
 	golang.org/x/sys v0.50.1-0.20261120131340-d4690d67735d
@@ -100,11 +100,12 @@ require (
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	go.uber.org/mock v0.6.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	go4.org v0.0.0-20261019143151-5b882263cdaf // indirect
+	go4.org v0.0.0-20261028031214-ed6929a230fe // indirect
+	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb // indirect
 	golang.org/x/mod v0.43.1-0.20261112161916-2b553c8b61bf // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.1-0.20261117190556-9e7a977af666 // indirect
-	golang.org/x/tools v0.53.1-0.20261123215244-e10a8136e8de // indirect
+	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b // indirect
 	google.golang.org/grpc v1.84.0 // indirect
 	lukechampine.com/blake3 v1.4.1 // indirect
